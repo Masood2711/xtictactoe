@@ -1,0 +1,135 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #df7474;
+  }
+  
+  #root {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .game-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  h1 {
+    color: #333;
+    margin-top: 0;
+  }
+  
+  .scoreboard {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 25px 0;
+  }
+  
+  .score {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 18px;
+  }
+  
+  .score strong {
+    font-size: 24px;
+    color: #df7474;
+  }
+  
+  .status {
+    color: #444;
+    margin: 20px 0;
+  }
+  
+  .board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 300px;
+    max-width: 100%;
+    margin: 25px auto;
+  }
+  
+  .cell {
+    aspect-ratio: 1;
+    width: 100%;
+    font-size: 40px;
+    font-weight: bold;
+    background-color: #f3f3f3;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #df7474;
+  }
+  
+  .cell:hover:not(:disabled) {
+    background-color: #ffe5e5;
+  }
+  
+  .cell:disabled {
+    cursor: not-allowed;
+  }
+  
+  .buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .buttons button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .restart-btn {
+    background-color: #df7474;
+    color: white;
+  }
+  
+  .reset-btn {
+    background-color: #444;
+    color: white;
+  }
+  
+  .play-btn {
+    background-color: #27864a;
+    color: white;
+  }
+  
+  .buttons button:hover {
+    opacity: 0.85;
+  }
+  
+  @media (max-width: 400px) {
+    .game-card {
+      padding: 20px 12px;
+    }
+  
+    .board {
+      gap: 7px;
+    }
+  
+    .buttons button {
+      padding: 10px 12px;
+    }
+  }
+  
