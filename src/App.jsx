@@ -116,20 +116,9 @@ function App() {
 
       {/* Scoreboard */}
       <div className="scoreboard">
-        <div className="score">
-          <span>X</span>
-          <strong>{scores.X}</strong>
-        </div>
-
-        <div className="score">
-          <span>Draws</span>
-          <strong>{scores.draws}</strong>
-        </div>
-
-        <div className="score">
-          <span>O</span>
-          <strong>{scores.O}</strong>
-        </div>
+        <span>X: {scores.X}</span>
+        <span>Draws: {scores.draws}</span>
+        <span>O: {scores.O}</span>
       </div>
 
       {/* Turn or winner message */}
